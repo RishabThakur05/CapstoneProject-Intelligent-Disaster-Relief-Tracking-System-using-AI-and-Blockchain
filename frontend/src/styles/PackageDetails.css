@@ -1,0 +1,157 @@
+.package-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.package-details-container h1 {
+  margin-bottom: 32px;
+  color: #1e293b;
+}
+
+.package-info {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 32px;
+}
+
+.package-info h2 {
+  margin-bottom: 24px;
+  color: #2563eb;
+  font-family: monospace;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.info-item {
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-item label {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.info-item span {
+  font-size: 1rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.blockchain-section {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.blockchain-section h2 {
+  margin-bottom: 24px;
+  color: #1e293b;
+}
+
+.verification {
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.verification.valid {
+  background-color: #d1fae5;
+  color: #065f46;
+  border: 2px solid #10b981;
+}
+
+.verification.invalid {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 2px solid #dc2626;
+}
+
+.ledger-timeline {
+  position: relative;
+  padding-left: 40px;
+}
+
+.ledger-timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #3b82f6, #8b5cf6);
+}
+
+.ledger-entry {
+  position: relative;
+  margin-bottom: 32px;
+  display: flex;
+  gap: 16px;
+}
+
+.entry-index {
+  position: absolute;
+  left: -40px;
+  width: 32px;
+  height: 32px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  z-index: 1;
+}
+
+.entry-content {
+  flex: 1;
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 3px solid #3b82f6;
+}
+
+.entry-content h4 {
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.entry-content p {
+  margin: 6px 0;
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.hash-info {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.hash-info p {
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: #8b5cf6;
+  word-break: break-all;
+}
+
+.hash-info .prev-hash {
+  color: #64748b;
+}
