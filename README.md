@@ -279,32 +279,6 @@ Each package status change creates an immutable ledger entry:
 8. **View Blockchain Ledger**:
    - Click on package to see complete immutable history
 
-## 📝 Key Concepts for Viva
-
-### 1. Why Blockchain for Relief Tracking?
-- **Immutability**: Once recorded, data cannot be altered
-- **Transparency**: All stakeholders can verify transactions
-- **Accountability**: Clear audit trail prevents corruption
-- **Trust**: No single point of control
-
-### 2. How AI Helps in Disaster Management?
-- **Predictive Analysis**: Forecast high-risk areas
-- **Resource Optimization**: Calculate exact needs
-- **Priority Setting**: Identify critical regions first
-- **Data-Driven Decisions**: Remove guesswork
-
-### 3. Role-Based Access Control Benefits?
-- **Security**: Users only access what they need
-- **Accountability**: Actions tied to specific roles
-- **Workflow**: Clear separation of responsibilities
-- **Scalability**: Easy to add new roles
-
-### 4. MERN Stack Advantages?
-- **JavaScript Everywhere**: Same language for frontend and backend
-- **JSON**: Seamless data flow
-- **React**: Component-based, reusable UI
-- **MongoDB**: Flexible schema for evolving requirements
-- **Node.js**: Fast, scalable backend
 
 ## 🔧 Future Enhancements
 
@@ -317,10 +291,8 @@ Each package status change creates an immutable ledger entry:
 - Advanced analytics and reporting
 - QR code scanning for packages
 
-## 📄 License
 
-MIT License - Feel free to use for educational purposes
 
 ## 👥 Contributors
 
-Built as a B.Tech project demonstrating full-stack development with AI and blockchain concepts.
+Rishab Thakur, Abhinav Singh, Devesh Tripathi, Sachin Rana, Abhishek, Aman Jaiswal
